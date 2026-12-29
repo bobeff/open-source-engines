@@ -47,6 +47,8 @@ powerful cross-platform games. [[source]](https://github.com/MonoGame/MonoGame)
 
 - **[Cocos2d-x](https://www.cocos.com/en/cocos2d-x)** - Open-source, flexible, and lightweight 2D game engine. [[source]](https://github.com/cocos2d/cocos2d-x)
 
+- **[Conqueror's Engine](https://conquerorsengine.com)** - A 2D and 3D game engine with an editor, written in C++23. Scripting in its own languages, C#, Python, Java, Rust and Zig. [[source]](https://github.com/conquerorsengine/conqueror)
+
 - **[Cute Framework](https://randygaul.github.io/cute_framework/#)** - The cutest framework available for making 2D games in C++. [[source]](https://github.com/RandyGaul/cute_framework)
 
 - **[Defold](https://defold.com)** - The game engine for high-performance cross-platform games. [[source]](https://github.com/defold/defold)
