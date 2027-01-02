@@ -140,3 +140,5 @@ powerful cross-platform games. [[source]](https://github.com/MonoGame/MonoGame)
 - **[Fyrox](https://fyrox.rs)** - 3D and 2D game engine written in Rust. [[source]](https://github.com/FyroxEngine/Fyrox)
 
 - **[Macroquad](https://macroquad.rs)** - Simple and easy to use game library for Rust programming language. [[source]](https://github.com/not-fl3/macroquad)
+
+- **[Space3d](https://space3d.dev)** - Cross-platform Rust 3D game engine with a scene editor and fixed-tick gameplay tests. [[source]](https://github.com/SpaceCorps/Space3d)
